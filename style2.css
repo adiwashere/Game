@@ -1,0 +1,33 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: rgb(165, 102, 24);
+    
+
+}
+
+.container{
+    
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+   
+    flex-wrap: wrap;
+    text-align: center;
+    
+}
+
+.p2{
+    font-family:monospace
+
+}
+
+.container{
+    text-decoration: none;
+    
+    font-family:monospace
+
+}
