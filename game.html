@@ -60,7 +60,6 @@ function moveTarget(){
     target.style.top = y + "px";
 }
 
-// clicking chocolate
 target.addEventListener("click", () => {
     if(!gameRunning) return;
     score++;
@@ -68,10 +67,8 @@ target.addEventListener("click", () => {
     moveTarget();
 });
 
-// move automatically
 let moveInterval = setInterval(moveTarget, 1200);
 
-// timer countdown
 let timerInterval = setInterval(() => {
     timeLeft--;
     timerDisplay.innerText = "Time: " + timeLeft;
@@ -81,12 +78,11 @@ let timerInterval = setInterval(() => {
         clearInterval(timerInterval);
         clearInterval(moveInterval);
 
-        // go to result page
         window.location.href = "result.html?score=" + score;
     }
 }, 1000);
 
-// initial position
+
 moveTarget();
 </script>
 
